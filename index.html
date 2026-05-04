@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Date & Pulse | Meet Singles Near You – Start Chatting Now</title>
+  <meta name="description" content="Date & Pulse – fast, safe & fun way to connect with real singles nearby. Thousands active today in US, UK, Canada & Australia. Free signup in 30 seconds." />
+  <link rel="canonical" href="https://example.com/date-and-pulse" />
+  <meta property="og:title" content="Date & Pulse | Meet Real Singles Close To You" />
+  <meta property="og:description" content="Fast, private & easy. Start chatting with authentic singles in your area. Join free now." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/date-and-pulse" />
+  <meta property="og:image" content="https://i.postimg.cc/ZKGKpWJQ/IMG-20260504-234935.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Date & Pulse | Meet Singles Near You" />
+  <meta name="twitter:description" content="Connect with real people. Free and secure. See your matches now." />
+  <meta name="twitter:image" content="https://i.postimg.cc/ZKGKpWJQ/IMG-20260504-234935.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #0b0710; color: #e9e6f2; }
+    .date-pulse-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #4c1d95 100%); }
+    .dp-card { background: rgba(20, 12, 32, 0.85); backdrop-filter: blur(2px); border: 1px solid rgba(139, 92, 246, 0.3); transition: all 0.3s ease; }
+    .dp-card:hover { transform: translateY(-6px); border-color: #ec4899; box-shadow: 0 25px 35px -12px rgba(236, 72, 153, 0.3); }
+    .feature-img-wrapper { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 1rem; background: linear-gradient(135deg, #2d1b4e, #1a0f2e); display: flex; align-items: center; justify-content: center; }
+    .feature-img { width: 100%; height: 100%; object-fit: cover; object-position: center center; transition: transform 0.4s ease; display: block; }
+    .dp-card:hover .feature-img { transform: scale(1.08); }
+    .testimonial-img { width: 56px; height: 56px; border-radius: 9999px; object-fit: cover; border: 2px solid #db2777; }
+    .hero-img, .chat-img { border-radius: 1.5rem; object-fit: cover; width: 100%; }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    .animate-bounce-slow { animation: bounce 1s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    .animate-pulse-slow { animation: pulse 1.5s infinite; }
+    
+    /* Quiz button styles */
+    .quiz-option {
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .quiz-option.selected {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-color: #34d399;
+      color: white;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+      transform: scale(1.02);
+    }
+    .step-active {
+      background: linear-gradient(135deg, #ec4899, #db2777);
+      box-shadow: 0 0 10px rgba(236, 72, 153, 0.5);
+    }
+    .step-completed {
+      background: linear-gradient(135deg, #10b981, #059669);
+    }
+    .continue-btn-enabled {
+      background: linear-gradient(135deg, #ec4899, #db2777);
+      opacity: 1;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 border-b border-pink-800/50 bg-black/80 backdrop-blur-xl shadow-2xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8">
+      <a href="#hero" class="flex items-center gap-2 font-black tracking-tight text-white">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-pink-600 to-purple-700 text-white text-xl shadow-lg">D</span>
+        <span class="text-xl tracking-wide">Date<span class="text-pink-400">&</span>Pulse</span>
+      </a>
+      <nav class="hidden items-center gap-7 md:flex">
+        <a href="#features" class="text-sm font-semibold text-gray-300 hover:text-pink-400 transition">Features</a>
+        <a href="#how-it-works" class="text-sm font-semibold text-gray-300 hover:text-pink-400 transition">How it works</a>
+        <a href="#testimonials" class="text-sm font-semibold text-gray-300 hover:text-pink-400 transition">Reviews</a>
+        <a href="#faq" class="text-sm font-semibold text-gray-300 hover:text-pink-400 transition">FAQ</a>
+        <a href="#contact" class="text-sm font-semibold text-gray-300 hover:text-pink-400 transition">Contact</a>
+      </nav>
+      <a href="https://my.mountaff.com/smartlink?key=288199" class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-600 to-purple-700 px-5 py-2.5 text-sm font-bold text-white shadow-xl shadow-pink-900/30 transition hover:scale-105">Start Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="scroll-mt-24 pt-10 pb-16 date-pulse-gradient">
+      <div class="mx-auto flex max-w-7xl flex-col-reverse items-center gap-10 px-5 sm:px-8 lg:flex-row">
+        <div class="w-full lg:w-1/2">
+          <p class="mb-3 inline-flex items-center rounded-full bg-pink-900/50 px-5 py-1.5 text-sm font-bold text-pink-300 backdrop-blur-sm border border-pink-600">✨ Date & Pulse — fresh connections</p>
+          <h1 class="max-w-2xl text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">Meet <span class="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">Real Singles</span> Near You, Ready To Chat Tonight</h1>
+          <p class="mt-5 max-w-xl text-base text-gray-300 sm:text-lg">Thousands of active singles across US, UK, Canada & Australia are looking to connect. Your next match is one click away — for real.</p>
+          <ul class="mt-6 flex flex-wrap gap-3 text-sm font-semibold text-gray-200">
+            <li class="inline-flex items-center gap-2 rounded-full bg-black/50 backdrop-blur px-4 py-2 shadow-sm border border-pink-700"><span class="text-emerald-400 text-lg">✓</span> Free Signup</li>
+            <li class="inline-flex items-center gap-2 rounded-full bg-black/50 backdrop-blur px-4 py-2 shadow-sm border border-pink-700"><span class="text-emerald-400 text-lg">✓</span> Private & Secure</li>
+            <li class="inline-flex items-center gap-2 rounded-full bg-black/50 backdrop-blur px-4 py-2 shadow-sm border border-pink-700"><span class="text-emerald-400 text-lg">✓</span> Takes 30 Seconds</li>
+          </ul>
+          <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+            <a href="https://my.mountaff.com/smartlink?key=288199" class="inline-flex w-full items-center justify-center rounded-full bg-pink-600 px-6 py-4 text-base font-bold text-white shadow-xl shadow-pink-900/40 transition-transform hover:scale-[1.02]">👉 See My Matches</a>
+          </div>
+          <div class="mt-6 flex justify-center gap-6 sm:justify-start">
+            <div class="text-center"><div class="text-xl font-bold text-white">124,500+</div><div class="text-[10px] text-pink-300 uppercase tracking-wide">Happy Matches</div></div>
+            <div class="text-center"><div class="text-xl font-bold text-white">2,340+</div><div class="text-[10px] text-pink-300 uppercase tracking-wide">Active Today</div></div>
+            <div class="text-center"><div class="text-xl font-bold text-white">89%</div><div class="text-[10px] text-pink-300 uppercase tracking-wide">Success Rate</div></div>
+          </div>
+          <div class="mt-4 flex items-center justify-center gap-2 rounded-full bg-black/40 backdrop-blur px-3 py-1.5 text-xs text-white sm:justify-start w-fit">
+            <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span></span>
+            <span id="random-person">Sarah from Chicago</span> just joined
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2">
+          <img src="https://i.postimg.cc/ZKGKpWJQ/IMG-20260504-234935.png" alt="Date & Pulse dating lifestyle" class="hero-img shadow-2xl ring-2 ring-pink-500/40" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAT PREVIEW SECTION -->
+    <section id="chat-preview" class="scroll-mt-24 bg-[#0f0a18] py-16 border-y border-pink-900/40">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="overflow-hidden rounded-3xl bg-black/50 backdrop-blur-md shadow-2xl ring-1 ring-pink-800/60">
+          <div class="grid items-center gap-0 lg:grid-cols-2">
+            <div class="p-7 sm:p-9">
+              <div class="mb-5 flex items-center gap-4">
+                <img src="https://i.postimg.cc/8zbX4DkP/FB-IMG-1777906086651.jpg" alt="profile preview" class="h-16 w-16 rounded-full object-cover ring-2 ring-pink-500 shadow-lg" />
+                <div><p class="text-sm font-bold text-pink-400">🔥 Active conversation preview</p><h2 class="text-2xl font-extrabold text-white">Real Chats Start Here</h2></div>
+              </div>
+              <div class="space-y-3.5">
+                <div class="max-w-md rounded-2xl bg-purple-950/60 px-5 py-3 text-gray-200 shadow-sm border border-pink-700/50">💬 “Hey! Love your vibe, wanna chat?”</div>
+                <div class="max-w-md rounded-2xl bg-purple-950/60 px-5 py-3 text-gray-200 shadow-sm border border-pink-700/50">💬 “You seem really cool — where are you from?”</div>
+                <div class="max-w-md rounded-2xl bg-purple-950/60 px-5 py-3 text-gray-200 shadow-sm border border-pink-700/50">💬 “I'd love to get to know you 😊”</div>
+              </div>
+              <div class="flex items-center gap-2 text-pink-400 text-sm mt-3">
+                <span class="flex gap-1"><span class="w-1.5 h-1.5 bg-pink-400 rounded-full animate-bounce"></span><span class="w-1.5 h-1.5 bg-pink-400 rounded-full animate-bounce delay-75"></span><span class="w-1.5 h-1.5 bg-pink-400 rounded-full animate-bounce delay-150"></span></span>
+                <span>Someone is typing...</span>
+              </div>
+              <p class="mt-5 text-sm text-pink-300">Real messages that active members exchange daily on Date & Pulse.</p>
+              <div class="mt-7"><a href="https://my.mountaff.com/smartlink?key=288199" class="inline-flex w-full items-center justify-center rounded-full bg-pink-600 px-6 py-3.5 text-base font-bold text-white shadow-md transition hover:scale-[1.02]">👉 Unlock My Messages</a></div>
+            </div>
+            <div class="bg-purple-950/30 p-5 sm:p-7">
+              <img src="https://i.postimg.cc/Dw175SRW/FB-IMG-1777904922246.jpg" alt="chat preview" class="chat-img shadow-2xl" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION WITH GAMIFICATION (Step 1,2,3 with button clicks) -->
+    <section id="quiz" class="scroll-mt-24 bg-[#120c1f] py-16">
+      <div class="mx-auto max-w-3xl px-5 sm:px-8">
+        <div class="rounded-3xl bg-black/60 backdrop-blur-lg p-6 shadow-2xl ring-1 ring-pink-800 sm:p-8">
+          <!-- Progress Indicator with Step Numbers -->
+          <div class="mb-6">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <div id="step1badge" class="flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300">1</div>
+                <span class="text-xs text-gray-400">Looking for</span>
+              </div>
+              <div class="h-0.5 w-8 bg-gray-700"></div>
+              <div class="flex items-center gap-2">
+                <div id="step2badge" class="flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300">2</div>
+                <span class="text-xs text-gray-400">Age</span>
+              </div>
+              <div class="h-0.5 w-8 bg-gray-700"></div>
+              <div class="flex items-center gap-2">
+                <div id="step3badge" class="flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300">3</div>
+                <span class="text-xs text-gray-400">Interested in</span>
+              </div>
+            </div>
+            <div class="mt-2 h-1.5 w-full rounded-full bg-gray-800">
+              <div id="progressBar" class="h-1.5 w-0 rounded-full bg-gradient-to-r from-pink-500 to-purple-500 transition-all duration-500"></div>
+            </div>
+          </div>
+
+          <h2 class="text-3xl font-extrabold text-white">Find Your Perfect Match</h2>
+          
+          <div class="mt-8 space-y-8">
+            <!-- Step 1: What are you looking for? -->
+            <div>
+              <h3 class="mb-4 text-lg font-bold text-gray-200">What are you looking for?</h3>
+              <div class="grid gap-3 sm:grid-cols-3">
+                <button data-step="1" data-value="Serious Relationship" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">Serious Relationship</button>
+                <button data-step="1" data-value="Casual Chat" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">Casual Chat</button>
+                <button data-step="1" data-value="New Friends" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">New Friends</button>
+              </div>
+            </div>
+
+            <!-- Step 2: Select Age Range -->
+            <div>
+              <h3 class="mb-4 text-lg font-bold text-gray-200">Select Age Range</h3>
+              <div class="grid gap-3 sm:grid-cols-4">
+                <button data-step="2" data-value="18-24" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">18–24</button>
+                <button data-step="2" data-value="25-34" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">25–34</button>
+                <button data-step="2" data-value="35-44" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">35–44</button>
+                <button data-step="2" data-value="45+" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">45+</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Interested in? -->
+            <div>
+              <h3 class="mb-4 text-lg font-bold text-gray-200">Interested in?</h3>
+              <div class="grid gap-3 sm:grid-cols-3">
+                <button data-step="3" data-value="Women" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">Women</button>
+                <button data-step="3" data-value="Men" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">Men</button>
+                <button data-step="3" data-value="Both" class="quiz-option rounded-2xl border border-pink-700 bg-black/40 px-4 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-pink-500">Both</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Continue Button (initially disabled, enabled after all 3 steps) -->
+          <div class="mt-10">
+            <a id="continueBtn" href="#" class="inline-flex w-full items-center justify-center rounded-full bg-gray-600 px-6 py-4 text-base font-bold text-gray-300 shadow-lg transition-all duration-300 cursor-not-allowed opacity-50 pointer-events-none">👉 Complete all steps to continue</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="scroll-mt-24 bg-[#0c0818] py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-4xl font-extrabold text-white sm:text-5xl">Why Singles Love Date & Pulse</h2>
+          <p class="mt-4 text-lg text-purple-300">Modern, fast, and built for real connections near you.</p>
+        </div>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="dp-card rounded-2xl p-5 shadow-xl"><div class="feature-img-wrapper mb-4"><img src="https://i.postimg.cc/1t08nWrt/FB-IMG-1777906312307.jpg" alt="Smart Matching" class="feature-img"></div><h3 class="text-xl font-bold text-white mt-2">Smart Matching</h3><p class="mt-2 text-sm text-purple-200">Find compatible people effortlessly.</p></div>
+          <div class="dp-card rounded-2xl p-5 shadow-xl"><div class="feature-img-wrapper mb-4"><img src="https://i.postimg.cc/MTHLX4Sc/FB-IMG-1777906529028.jpg" alt="Real & Active" class="feature-img"></div><h3 class="text-xl font-bold text-white mt-2">Real & Active</h3><p class="mt-2 text-sm text-purple-200">Members online now — ready to chat.</p></div>
+          <div class="dp-card rounded-2xl p-5 shadow-xl"><div class="feature-img-wrapper mb-4"><img src="https://i.postimg.cc/HxvJHJYg/FB-IMG-1777905441081.jpg" alt="Fast & Easy" class="feature-img"></div><h3 class="text-xl font-bold text-white mt-2">Fast & Easy</h3><p class="mt-2 text-sm text-purple-200">Smooth messaging, instant replies.</p></div>
+          <div class="dp-card rounded-2xl p-5 shadow-xl"><div class="feature-img-wrapper mb-4"><img src="https://i.postimg.cc/8zbX4DkP/FB-IMG-1777906086651.jpg" alt="Privacy Protected" class="feature-img"></div><h3 class="text-xl font-bold text-white mt-2">Privacy Protected</h3><p class="mt-2 text-sm text-purple-200">Secure environment.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-pink-950/30 py-12 border-y border-pink-800/50"><div class="text-center"><span class="px-6 py-3 bg-black/60 backdrop-blur rounded-full text-pink-300 font-bold inline-block shadow-lg ring-1 ring-pink-600">🌍 Trending in US, UK, Canada & Australia — 2,340+ active singles</span></div></section>
+
+    <section id="how-it-works" class="py-16 bg-[#0a0713]"><div class="max-w-6xl mx-auto px-5"><div class="text-center"><h2 class="text-3xl font-extrabold text-white">How Date & Pulse Works</h2><p class="text-purple-300 mt-2">Three simple steps to meet real people</p></div><div class="grid gap-6 mt-10 md:grid-cols-3"><div class="bg-black/40 backdrop-blur p-6 rounded-2xl border border-pink-800/60 text-center"><div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-pink-600 text-white text-xl font-black">1</div><h3 class="mt-4 font-bold text-xl text-white">Create Free Profile</h3><p class="text-sm text-gray-300">Sign up in seconds, no hidden fees.</p></div><div class="bg-black/40 backdrop-blur p-6 rounded-2xl border border-pink-800/60 text-center"><div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-pink-600 text-white text-xl font-black">2</div><h3 class="mt-4 font-bold text-xl text-white">Browse Local Matches</h3><p class="text-sm text-gray-300">Discover singles near you.</p></div><div class="bg-black/40 backdrop-blur p-6 rounded-2xl border border-pink-800/60 text-center"><div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-pink-600 text-white text-xl font-black">3</div><h3 class="mt-4 font-bold text-xl text-white">Start Chatting Instantly</h3><p class="text-sm text-gray-300">Send messages, make real connections.</p></div></div></div></section>
+
+    <section id="testimonials" class="scroll-mt-24 bg-[#0f0b1a] py-16">
+      <div class="max-w-6xl mx-auto px-5"><div class="text-center"><h2 class="text-4xl font-extrabold text-white">Members Speak</h2><p class="text-pink-300 mt-2">Real stories from US, UK, Canada & Australia</p></div>
+      <div class="grid gap-8 mt-12 md:grid-cols-3">
+        <div class="dp-card rounded-2xl p-6 shadow-xl"><div class="flex text-amber-400 text-lg">★★★★★</div><p class="mt-3 text-gray-200">“I started talking to someone within minutes — super easy and fun!”</p><div class="flex items-center gap-4 mt-5"><img src="https://i.postimg.cc/Dw175SRW/FB-IMG-1777904922246.jpg" class="testimonial-img"><div><p class="font-bold text-white">Jessica, 26</p><p class="text-xs text-pink-400">Austin, TX (USA)</p></div></div></div>
+        <div class="dp-card rounded-2xl p-6 shadow-xl"><div class="flex text-amber-400 text-lg">★★★★★</div><p class="mt-3 text-gray-200">“Finally a platform with active users nearby. Highly recommend.”</p><div class="flex items-center gap-4 mt-5"><img src="https://i.postimg.cc/zBCdcr83/FB-IMG-1777905267675.jpg" class="testimonial-img"><div><p class="font-bold text-white">Michael, 31</p><p class="text-xs text-pink-400">London, UK</p></div></div></div>
+        <div class="dp-card rounded-2xl p-6 shadow-xl"><div class="flex text-amber-400 text-lg">★★★★★</div><p class="mt-3 text-gray-200">“Date & Pulse changed my dating life — feels authentic and safe.”</p><div class="flex items-center gap-4 mt-5"><img src="https://i.postimg.cc/1t08nWrt/FB-IMG-1777906312307.jpg" class="testimonial-img"><div><p class="font-bold text-white">Amanda, 29</p><p class="text-xs text-pink-400">Toronto, Canada</p></div></div></div>
+      </div></div>
+    </section>
+
+    <section class="date-pulse-gradient py-16 text-white border-y border-pink-900/50">
+      <div class="max-w-6xl mx-auto px-5 flex flex-col lg:flex-row items-center gap-10">
+        <div class="lg:w-1/2 text-center lg:text-left"><h2 class="text-3xl font-black">Your Match Is Waiting Right Now</h2><p class="mt-3 text-gray-200">Don't wait — start real conversations with singles in US, UK, Canada & Australia today.</p><a href="https://my.mountaff.com/smartlink?key=288199" class="mt-7 inline-block bg-white text-purple-900 font-bold px-7 py-3.5 rounded-full shadow-xl hover:scale-105 transition">👉 Start Matching Now</a></div>
+        <div class="lg:w-1/2"><img src="https://i.postimg.cc/s2FQjnB2/mid-cta-image-e86020b4d6444da0b73b9f0a5315cf38.webp" class="rounded-2xl shadow-2xl w-full object-cover ring-1 ring-pink-400" alt="Romantic dating connection"></div>
+      </div>
+      <div class="text-center mt-10 max-w-3xl mx-auto px-5"><p class="text-pink-200 text-lg italic font-light">"Every great love story starts with a single hello. Your next chapter begins with one click. Find someone who makes your heart pulse."</p><p class="text-white/70 text-sm mt-3">✨ Real connections. Real moments. Real love. ✨</p></div>
+    </section>
+
+    <section class="bg-[#0b0712] py-16"><div class="max-w-5xl mx-auto px-5 text-center"><h2 class="text-3xl font-extrabold text-white">Safe & Secure Experience</h2><p class="text-pink-300 mt-2">Your privacy is our priority.</p><div class="flex flex-wrap justify-center gap-4 mt-6 text-xs text-gray-400"><span>✓ Real People</span> <span>✓ No Bots</span> <span>✓ 24/7 Moderation</span> <span>✓ Easy Block & Report</span></div><div class="grid gap-5 mt-10 md:grid-cols-3"><div class="p-5 bg-black/40 backdrop-blur rounded-2xl border border-pink-800"><span class="text-4xl">🔒</span><h3 class="font-bold mt-2 text-white">Privacy Protected</h3><p class="text-sm text-gray-300">Your data stays encrypted & safe.</p></div><div class="p-5 bg-black/40 backdrop-blur rounded-2xl border border-pink-800"><span class="text-4xl">✅</span><h3 class="font-bold mt-2 text-white">Verified Profiles</h3><p class="text-sm text-gray-300">Authentic members, fewer fakes.</p></div><div class="p-5 bg-black/40 backdrop-blur rounded-2xl border border-pink-800"><span class="text-4xl">🛡️</span><h3 class="font-bold mt-2 text-white">Safe Platform</h3><p class="text-sm text-gray-300">Block & report tools included.</p></div></div></div></section>
+
+    <section id="faq" class="bg-[#0a0713] py-16"><div class="max-w-3xl mx-auto px-5"><div class="text-center"><h2 class="text-3xl font-extrabold text-white">Frequently Asked Questions</h2><p class="text-pink-300">Everything you need to know</p></div><div class="mt-8 space-y-4"><details class="group rounded-xl border border-pink-800 bg-black/40 backdrop-blur p-5"><summary class="flex cursor-pointer list-none justify-between font-bold text-gray-100"><span>Is Date & Pulse free to join?</span><span class="text-pink-400 transition group-open:rotate-45">+</span></summary><p class="mt-2 text-gray-300 text-sm">Yes! Creating your profile and browsing matches is completely free.</p></details><details class="group rounded-xl border border-pink-800 bg-black/40 backdrop-blur p-5"><summary class="flex cursor-pointer list-none justify-between font-bold text-gray-100"><span>Is it safe and private?</span><span class="text-pink-400 transition group-open:rotate-45">+</span></summary><p class="mt-2 text-gray-300 text-sm">Absolutely — your privacy is protected.</p></details><details class="group rounded-xl border border-pink-800 bg-black/40 backdrop-blur p-5"><summary class="flex cursor-pointer list-none justify-between font-bold text-gray-100"><span>How fast can I start chatting?</span><span class="text-pink-400 transition group-open:rotate-45">+</span></summary><p class="mt-2 text-gray-300 text-sm">Just 30 seconds to sign up, then you can start.</p></details><details class="group rounded-xl border border-pink-800 bg-black/40 backdrop-blur p-5"><summary class="flex cursor-pointer list-none justify-between font-bold text-gray-100"><span>Are there real active members?</span><span class="text-pink-400 transition group-open:rotate-45">+</span></summary><p class="mt-2 text-gray-300 text-sm">Yes! Thousands of real singles join daily across US, UK, Canada & Australia.</p></details></div></div></section>
+
+    <section id="cta" class="scroll-mt-24 relative overflow-hidden bg-gradient-to-r from-purple-900 via-pink-800 to-purple-900 py-20">
+      <div class="relative z-10 text-center max-w-3xl mx-auto px-5">
+        <div class="bg-gradient-to-r from-pink-600 to-purple-600 rounded-xl p-3 mb-6 inline-block mx-auto"><p class="text-xs uppercase tracking-wider text-white/80">Limited Offer Ends In</p><div class="flex justify-center gap-3 text-white text-xl font-bold"><div><span class="bg-black/50 px-3 py-1 rounded-lg" id="hours">02</span><span class="text-[10px] block">Hours</span></div><div><span class="bg-black/50 px-3 py-1 rounded-lg" id="minutes">45</span><span class="text-[10px] block">Mins</span></div><div><span class="bg-black/50 px-3 py-1 rounded-lg" id="seconds">30</span><span class="text-[10px] block">Secs</span></div></div></div>
+        <p class="text-sm font-bold uppercase tracking-wide text-pink-200">Start your journey</p><h2 class="text-4xl sm:text-5xl font-black text-white mt-2">See Your Matches Tonight</h2><p class="text-pink-100 text-lg mt-4">Join thousands finding real connections across US, UK, Canada & Australia. One click changes everything.</p><div class="mt-8"><a href="https://my.mountaff.com/smartlink?key=288199" class="inline-block bg-white text-pink-700 font-extrabold px-8 py-4 rounded-full shadow-2xl text-lg transition hover:scale-105">👉 See My Matches Now</a></div><p class="text-pink-200 text-sm mt-6">Free signup • Private & secure • 30 seconds</p><p class="text-[10px] text-white/40 mt-4">*By signing up, you agree to our Terms. This site contains affiliate links.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-pink-900/40 bg-black text-gray-400">
+    <div class="max-w-7xl mx-auto px-5 py-12"><div class="grid gap-8 md:grid-cols-4 items-start"><div class="md:col-span-1"><div class="flex items-center gap-2"><span class="bg-pink-700 text-white rounded-xl px-2 py-1 text-xl font-black">DP</span><span class="text-white font-bold text-lg">Date & Pulse</span></div><p class="text-sm mt-3 text-gray-400 max-w-xs">Modern dating for real connections. Local singles in US, UK, Canada & Australia at your fingertips.</p></div><div><h3 class="text-white text-sm uppercase font-bold tracking-wider">Product</h3><ul class="mt-3 space-y-2 text-sm"><li><a href="#features" class="hover:text-pink-400 transition">Features</a></li><li><a href="#how-it-works" class="hover:text-pink-400 transition">How it works</a></li><li><a href="#testimonials" class="hover:text-pink-400 transition">Reviews</a></li></ul></div><div><h3 class="text-white text-sm uppercase font-bold tracking-wider">Company</h3><ul class="mt-3 space-y-2 text-sm"><li><a href="#" class="hover:text-pink-400 transition">About</a></li><li><a href="#" class="hover:text-pink-400 transition">Careers</a></li><li><a href="#contact" class="hover:text-pink-400 transition">Contact</a></li></ul></div><div><h3 class="text-white text-sm uppercase font-bold tracking-wider">Legal</h3><ul class="mt-3 space-y-2 text-sm"><li><a href="#" class="hover:text-pink-400 transition">Privacy</a></li><li><a href="#" class="hover:text-pink-400 transition">Terms</a></li><li><a href="#" class="hover:text-pink-400 transition">Cookies</a></li></ul></div></div><div class="border-t border-white/10 mt-10 pt-6 text-center text-xs text-gray-500">© 2026 Date & Pulse — All rights reserved. Find love & friendship near you.</div></div>
+  </footer>
+
+  <script>
+    // Quiz gamification logic
+    let step1Completed = false;
+    let step2Completed = false;
+    let step3Completed = false;
+    let selectedValues = { step1: null, step2: null, step3: null };
+
+    function updateProgress() {
+      // Update step badges
+      const step1Badge = document.getElementById('step1badge');
+      const step2Badge = document.getElementById('step2badge');
+      const step3Badge = document.getElementById('step3badge');
+      const progressBar = document.getElementById('progressBar');
+      
+      if (step1Completed) {
+        step1Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-emerald-500 to-green-500 text-sm font-bold text-white shadow-lg transition-all duration-300";
+        step1Badge.innerText = "✓";
+      } else {
+        step1Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300";
+        step1Badge.innerText = "1";
+      }
+      
+      if (step2Completed) {
+        step2Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-emerald-500 to-green-500 text-sm font-bold text-white shadow-lg transition-all duration-300";
+        step2Badge.innerText = "✓";
+      } else {
+        step2Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300";
+        step2Badge.innerText = "2";
+      }
+      
+      if (step3Completed) {
+        step3Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-emerald-500 to-green-500 text-sm font-bold text-white shadow-lg transition-all duration-300";
+        step3Badge.innerText = "✓";
+      } else {
+        step3Badge.className = "flex h-8 w-8 items-center justify-center rounded-full bg-gray-700 text-sm font-bold text-white transition-all duration-300";
+        step3Badge.innerText = "3";
+      }
+      
+      // Update progress bar width
+      let completedCount = (step1Completed ? 1 : 0) + (step2Completed ? 1 : 0) + (step3Completed ? 1 : 0);
+      let percentage = (completedCount / 3) * 100;
+      progressBar.style.width = percentage + "%";
+      
+      // Enable/disable continue button
+      const continueBtn = document.getElementById('continueBtn');
+      if (step1Completed && step2Completed && step3Completed) {
+        continueBtn.className = "inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-pink-600 to-purple-600 px-6 py-4 text-base font-bold text-white shadow-lg transition-all duration-300 hover:scale-[1.02] cursor-pointer opacity-100 pointer-events-auto";
+        continueBtn.innerHTML = "👉 Find My Matches Now →";
+        continueBtn.href = "https://my.mountaff.com/smartlink?key=288199";
+      } else {
+        continueBtn.className = "inline-flex w-full items-center justify-center rounded-full bg-gray-600 px-6 py-4 text-base font-bold text-gray-300 shadow-lg transition-all duration-300 cursor-not-allowed opacity-50 pointer-events-none";
+        continueBtn.innerHTML = "👉 Complete all 3 steps to continue";
+        continueBtn.href = "#";
+      }
+    }
+
+    // Add click handlers to all quiz buttons
+    document.querySelectorAll('.quiz-option').forEach(button => {
+      button.addEventListener('click', function() {
+        const step = parseInt(this.getAttribute('data-step'));
+        const value = this.getAttribute('data-value');
+        
+        // Remove selected class from same step buttons
+        document.querySelectorAll(`.quiz-option[data-step="${step}"]`).forEach(btn => {
+          btn.classList.remove('selected');
+        });
+        
+        // Add selected class to this button
+        this.classList.add('selected');
+        
+        // Mark step as completed
+        if (step === 1) {
+          step1Completed = true;
+          selectedValues.step1 = value;
+        } else if (step === 2) {
+          step2Completed = true;
+          selectedValues.step2 = value;
+        } else if (step === 3) {
+          step3Completed = true;
+          selectedValues.step3 = value;
+        }
+        
+        updateProgress();
+      });
+    });
+
+    // Multi-country live activity
+    const cities = ['New York, NY', 'Los Angeles, CA', 'Chicago, IL', 'Austin, TX', 'Miami, FL', 'London, UK', 'Manchester, UK', 'Birmingham, UK', 'Toronto, ON', 'Vancouver, BC', 'Montreal, QC', 'Sydney, NSW', 'Melbourne, VIC', 'Brisbane, QLD'];
+    const names = ['Sarah', 'Mike', 'Jessica', 'David', 'Emma', 'James', 'Olivia', 'Daniel', 'Sophia', 'Matthew', 'Charlotte', 'William'];
+    
+    function updateLiveActivity() {
+      const randomName = names[Math.floor(Math.random() * names.length)];
+      const randomCity = cities[Math.floor(Math.random() * cities.length)];
+      const element = document.getElementById('random-person');
+      if (element) element.innerText = `${randomName} from ${randomCity}`;
+    }
+    setInterval(updateLiveActivity, 8000);
+    updateLiveActivity();
+    
+    // Countdown Timer
+    function startCountdown() {
+      let hours = 2, minutes = 45, seconds = 30;
+      const hoursElem = document.getElementById('hours');
+      const minutesElem = document.getElementById('minutes');
+      const secondsElem = document.getElementById('seconds');
+      if (!hoursElem) return;
+      const timer = setInterval(() => {
+        if (seconds === 0) {
+          if (minutes === 0) {
+            if (hours === 0) { clearInterval(timer); hoursElem.innerText = '00'; minutesElem.innerText = '00'; secondsElem.innerText = '00'; return; }
+            hours--; minutes = 59; seconds = 59;
+          } else { minutes--; seconds = 59; }
+        } else { seconds--; }
+        hoursElem.innerText = hours.toString().padStart(2, '0');
+        minutesElem.innerText = minutes.toString().padStart(2, '0');
+        secondsElem.innerText = seconds.toString().padStart(2, '0');
+      }, 1000);
+    }
+    startCountdown();
+  </script>
+</body>
+</html>
